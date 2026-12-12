@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product_code": "SUITE_CONTABLE_PRO_MAX",
-  "version": "2.0.47",
-  "release_date": "2026-11-27",
-  "notes": "Cambio de año: mientras el año nuevo no tenga su propia confirmación, se propone lo aprendido el año anterior para que lo confirmes, y si lo cambias se te pregunta qué regla queda.",
-  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.47/SuiteContableProMax_Portable_2.0.47.zip",
-  "sha256": "6a9858cf7bd922a9dea8f022cd3f9ce1313e0b7fde66adc27b919437fdc42e7e"
+  "version": "2.0.48",
+  "release_date": "2026-12-12",
+  "notes": "Venta y compra: el contador decide a qué cuenta lleva un domicilio, propina u otro impuesto o cargo, sin código ni base de impuesto. Corrige la contabilización de cargos llevados a otra cuenta en notas crédito de compra.",
+  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.48/SuiteContableProMax_Portable_2.0.48.zip",
+  "sha256": "dde95b899de4b2326a97afc1f363a65b49c39a3f399537f6b6385b942491fbe8"
 }
