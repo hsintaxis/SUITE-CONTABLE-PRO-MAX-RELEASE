@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product_code": "SUITE_CONTABLE_PRO_MAX",
-  "version": "2.0.48",
-  "release_date": "2026-12-12",
-  "notes": "Venta y compra: el contador decide a qué cuenta lleva un domicilio, propina u otro impuesto o cargo, sin código ni base de impuesto. Corrige la contabilización de cargos llevados a otra cuenta en notas crédito de compra.",
-  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.48/SuiteContableProMax_Portable_2.0.48.zip",
-  "sha256": "dde95b899de4b2326a97afc1f363a65b49c39a3f399537f6b6385b942491fbe8"
+  "version": "2.0.49",
+  "release_date": "2026-12-15",
+  "notes": "Sugerencias por empresa: al cambiar de empresa salen solas; al cambiar de empresa y programa se pregunta si los documentos pendientes pasan a la nueva y, si pasan, se abre lo aprendido por ella. Un cargo (IC, consumo, bolsas) ya no se copia desde otra factura cuando el XML no lo trae, así no queda un impuesto en cero pendiente.",
+  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.49/SuiteContableProMax_Portable_2.0.49.zip",
+  "sha256": "23b3e0b27060f7f8f827940253a92a8fed545201208405fb53b36a0efdc19461"
 }
