@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product_code": "SUITE_CONTABLE_PRO_MAX",
-  "version": "2.0.50",
-  "release_date": "2026-12-17",
-  "notes": "Descarga de soportes PDF y XML: un lote grande de facturas (por ejemplo 187) ya no se corta con «Failed to fetch»; el archivo ZIP se envía en bloques y baja de decenas de segundos a pocos segundos.",
-  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.50/SuiteContableProMax_Portable_2.0.50.zip",
-  "sha256": "35b66d62f61dd471cbef4ca978b9c83873cfd390900103ae77ccfbaf1f3b7bbd"
+  "version": "2.0.51",
+  "release_date": "2026-12-24",
+  "notes": "Nuevo asistente dentro de la Suite, con inteligencia artificial en tu propio computador: revisa las facturas contigo una por una, explica impuestos, deja listas causaciones y OK para que los apruebes, agrega y organiza columnas y te muestra u olvida lo aprendido. La primera vez que hagas una pregunta libre te pedirá descargar el motor y el modelo. Conserva datos y licencias.",
+  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.51/SuiteContableProMax_Portable_2.0.51.zip",
+  "sha256": "b104e60cbc0fababca24962a7cbdf512fc8d24b02e5e4bc0399ad64cf18a1c63"
 }
