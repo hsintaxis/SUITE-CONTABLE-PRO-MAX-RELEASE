@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product_code": "SUITE_CONTABLE_PRO_MAX",
-  "version": "2.0.51",
+  "version": "2.0.52",
   "release_date": "2026-12-24",
-  "notes": "Nuevo asistente dentro de la Suite, con inteligencia artificial en tu propio computador: revisa las facturas contigo una por una, explica impuestos, deja listas causaciones y OK para que los apruebes, agrega y organiza columnas y te muestra u olvida lo aprendido. La primera vez que hagas una pregunta libre te pedirá descargar el motor y el modelo. Conserva datos y licencias.",
-  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.51/SuiteContableProMax_Portable_2.0.51.zip",
-  "sha256": "b104e60cbc0fababca24962a7cbdf512fc8d24b02e5e4bc0399ad64cf18a1c63"
+  "notes": "El asistente queda listo tras reabrir la aplicación sin mostrar el modelo como pendiente de descarga, reconoce proveedores en singular o plural, empieza por la factura pendiente más antigua y responde al instante cuánto falta de un proveedor, asignar la cuenta por nombre y la diferencia entre dos impuestos. Conserva datos y licencias.",
+  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.52/SuiteContableProMax_Portable_2.0.52.zip",
+  "sha256": "e37c5fa9728f6d83ba5b2182ecbf8035985db9468352595c90dab0c2c883d086"
 }
