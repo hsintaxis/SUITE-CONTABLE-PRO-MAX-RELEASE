@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product_code": "SUITE_CONTABLE_PRO_MAX",
-  "version": "2.0.53",
-  "release_date": "2026-12-29",
-  "notes": "El botón del asistente ya no queda encima de Guardar ni de otros botones: es un círculo pequeño que se aparta solo, se oculta cuando hay un aviso abierto y se puede arrastrar. Conserva datos y licencias.",
-  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.53/SuiteContableProMax_Portable_2.0.53.zip",
-  "sha256": "00210ad5b2d27dd49b074fabfde280fdb8b9629b3efd4d136b9214277af83ff9"
+  "version": "2.0.54",
+  "release_date": "2026-12-30",
+  "notes": "Estados financieros corregidos: saldos que coinciden entre estados, indicadores y gráficas claros y advertencias legibles. Si el balance no cuadra, ya está cerrado o no empalma con el año anterior, no genera y explica por qué. Para que salgan los nombres bajo las firmas, agregue REPRESENTANTE_LEGAL, CONTADOR y TP_CONTADOR en los datos de la empresa. Mejoras en descargas, extracción de correos y convertidor (permite la clave del PDF). El asistente responde más preguntas y ofrece un recorrido completo. Conserva datos y licencias.",
+  "download_url": "https://github.com/hsintaxis/suite-contable-pro-max-release/releases/download/2.0.54/SuiteContableProMax_Portable_2.0.54.zip",
+  "sha256": "186bc85ec0e1721f9ca9189e97ed0fc67746a74b9d1b7926c760f27ff1832179"
 }
